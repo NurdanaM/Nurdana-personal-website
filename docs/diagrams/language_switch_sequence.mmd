@@ -1,0 +1,19 @@
+%% Sequence diagram (T3): how the language is chosen and switched (FR-02, FR-12, NFR-10).
+sequenceDiagram
+    actor V as Visitor
+    participant P as Page (HTML)
+    participant E as js/i18n.js
+    participant D as i18n/kz.js, ru.js, en.js
+    participant S as localStorage
+
+    V->>P: opens a page
+    P->>E: start
+    E->>E: language = ?lang in URL, else saved choice, else English
+    E->>D: get texts for this language
+    D-->>E: texts (a missing key falls back to English)
+    E->>P: fill texts, title, html lang, add ?lang to links
+    V->>P: clicks KZ
+    P->>E: setLanguage("kk")
+    E->>D: get Kazakh texts
+    E->>P: update the page without reload
+    E->>S: save "kk"

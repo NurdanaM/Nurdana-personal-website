@@ -1,0 +1,25 @@
+%% Component diagram (T3): files of the static site and what they use.
+flowchart LR
+    subgraph Hosting["InfinityFree (HTTPS)"]
+        Pages["7 HTML pages"]
+        CSS["css/style.css"]
+        I18N["js/i18n.js<br/>language engine"]
+        Main["js/main.js<br/>menu, email, dialogs, videos"]
+        Config["js/config.js<br/>email parts, links"]
+        Dict["i18n/en.js, ru.js, kz.js<br/>all texts"]
+        Img["assets/img<br/>photos, screenshots"]
+    end
+    LS[("localStorage<br/>in the visitor's browser")]
+    GF["Google Fonts<br/>IBM Plex"]
+    YT["YouTube nocookie<br/>only after a click"]
+
+    Pages --> CSS
+    Pages --> I18N
+    Pages --> Main
+    Pages --> Img
+    I18N --> Dict
+    I18N --> LS
+    Main --> I18N
+    Main --> Config
+    Main -.-> YT
+    Pages --> GF
