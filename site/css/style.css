@@ -1,28 +1,29 @@
-/* "Paper and ink" — shared styles for every page.
+/* "Paper and ink", strict version — shared styles for every page.
    Mobile first: base styles are for phones, media queries add tablet/desktop.
    Requirements: NFR-01 (responsive), NFR-03 (contrast, focus), FR-11, FR-14. */
 
 /* ---------- 1. Design tokens ---------- */
 :root {
   /* Colours (the only colours on the site) */
-  --paper: #F7F5F2;
-  --paper-2: #EFEBE5;
-  --ink: #2A2A2A;
-  --ink-soft: #5A5A5A;
-  --rule: #D8D2C9;
+  --paper: #F3F2EF;                     /* soft light grey, slightly warm, so photos stand out */
+  --paper-2: #E8E6E2;
+  --ink: #1D1E20;
+  --ink-soft: #55575B;
+  --rule: #D6D3CE;
   --accent: #7A1F2B;
   --accent-hover: #5E1620;
 
   /* Type */
-  --font-serif: "Noto Serif", "PT Serif", Georgia, "Times New Roman", serif;
-  --font-sans: "Inter", "Noto Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-head: var(--font-sans);        /* headings: same family, heavier and tighter */
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
   --text-label: 0.75rem;
   --text-small: 0.9375rem;
   --text-body: 1.0625rem;              /* 17 px */
   --text-lead: 1.25rem;
   --text-h2: 1.5rem;
   --text-h1: clamp(2.125rem, 1.6rem + 2.4vw, 3.25rem);
-  --leading: 1.65;
+  --leading: 1.6;
 
   /* Space */
   --space-1: 0.5rem;
@@ -61,9 +62,10 @@ body {
 }
 
 h1, h2, h3 {
-  font-family: var(--font-serif);
-  font-weight: 400;
-  line-height: 1.2;
+  font-family: var(--font-head);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
   color: var(--ink);
   margin: 0;
 }
@@ -103,10 +105,10 @@ img, svg { max-width: 100%; }
 
 /* Small label style: section numbers, dates, captions */
 .label {
-  font-family: var(--font-sans);
+  font-family: var(--font-mono);
   font-size: var(--text-label);
   font-weight: 500;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--ink-soft);
 }
@@ -159,29 +161,32 @@ a[data-external]:not(.icon-link)::after {
   column-gap: var(--space-2);
 }
 
+/* Brand: the name only, with a short accent rule on the left */
 .brand {
   grid-area: brand;
   display: inline-flex;
   align-items: center;
-  gap: 0.75rem;
+  min-height: 44px;
+  padding-left: 0.75rem;
+  border-left: 2px solid var(--accent);
   color: var(--ink);
   text-decoration: none;
-  font-family: var(--font-serif);
+  font-family: var(--font-head);
+  font-weight: 600;
   font-size: 1.0625rem;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
   justify-self: start;
 }
-.brand-mark {
-  display: inline-grid;
-  place-items: center;
-  width: 2.25rem;
-  height: 2.25rem;
-  border: 1px solid var(--accent);
-  color: var(--accent);
-  font-size: 0.875rem;
-  letter-spacing: 0.04em;
+.brand:hover { color: var(--accent); }
+/* Very narrow phones (320–380 px): name, KZ/RU/EN and Menu must fit on one row (AC-17) */
+@media (max-width: 380px) {
+  :root { --gutter: 1.25rem; }
+  .header-inner { column-gap: 0.5rem; }
+  .brand { font-size: 0.9375rem; padding-left: 0.6rem; }
+  .lang-switch button { min-width: 34px; padding: 0.4rem 0.3rem; }
+  .menu-toggle { padding: 0.4rem 0.6rem; }
 }
-.brand-name { display: none; }
-@media (min-width: 420px) { .brand-name { display: inline; } }
 
 .menu-toggle {
   grid-area: toggle;
@@ -307,9 +312,9 @@ main {
   margin-bottom: var(--space-5);
 }
 .page-head .label { margin: 0 0 var(--space-2); }
-.page-head h1 { font-size: var(--text-h1); }
+.page-head h1 { font-size: var(--text-h1); font-weight: 600; letter-spacing: -0.02em; }
 .lead {
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
   font-size: var(--text-lead);
   line-height: 1.55;
   color: var(--ink);
@@ -360,11 +365,12 @@ main {
 }
 .home-hero h1 {
   font-size: var(--text-h1);
+  font-weight: 600;
+  letter-spacing: -0.02em;
   margin: var(--space-2) 0 var(--space-1);
 }
 .tagline {
-  font-family: var(--font-serif);
-  font-style: italic;
+  font-family: var(--font-sans);
   font-size: var(--text-lead);
   color: var(--accent);
   margin-bottom: var(--space-4);
@@ -372,20 +378,16 @@ main {
 .home-text { max-width: var(--measure); }
 .home-more { margin-top: var(--space-3); }
 
-/* Portrait placeholder (replace with <img> when the photo is ready) */
+/* Portrait (FR-01) */
 .portrait {
   margin: 0;
   max-width: 220px;
   order: -1;                              /* on phones: portrait above the name */
 }
-.portrait-placeholder {
-  display: grid;
-  place-items: center;
-  aspect-ratio: 4 / 5;
-  background: var(--paper-2);
-  border: 1px dashed var(--ink-soft);
-  padding: var(--space-3);
-  text-align: center;
+.portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 @media (min-width: 900px) {
@@ -513,7 +515,7 @@ main {
   text-decoration-thickness: 1px;
   text-underline-offset: 0.2em;
 }
-.info-trigger::after { content: " +" / ""; font-family: var(--font-sans); }
+.info-trigger::after { content: " +" / ""; font-family: var(--font-mono); }
 .info-trigger:hover { color: var(--accent-hover); }
 
 .info-panel {
@@ -524,7 +526,7 @@ main {
   border: 1px solid var(--rule);
   border-top: 2px solid var(--accent);
 }
-.info-panel::backdrop { background: rgba(42, 42, 42, 0.45); }
+.info-panel::backdrop { background: rgba(29, 30, 32, 0.45); }
 .info-panel h2 { font-size: var(--text-h2); margin-bottom: var(--space-2); }
 .info-close {
   margin-top: var(--space-3);
@@ -546,20 +548,11 @@ main {
 }
 @media (min-width: 600px) { .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 1100px) { .gallery:not(.gallery--shots) { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.gallery--photos { align-items: start; }
 .media { margin: 0; }
 .media img { display: block; width: 100%; height: auto; }
-.media figcaption { margin-top: var(--space-1); }
-.media-placeholder {
-  display: grid;
-  place-items: center;
-  aspect-ratio: 4 / 5;
-  background: var(--paper-2);
-  border: 1px dashed var(--ink-soft);
-  padding: var(--space-2);
-  text-align: center;
-}
-.media-placeholder--shot,
-.media-placeholder--video { aspect-ratio: 16 / 9; }
+.gallery--shots .media img { border: 1px solid var(--rule); }   /* screenshots: hairline frame */
+.media figcaption { margin-top: var(--space-1); line-height: 1.5; }
 
 .videos { display: grid; gap: var(--space-3); margin-top: var(--space-3); }
 @media (min-width: 768px) { .videos { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
@@ -579,9 +572,12 @@ main {
   cursor: pointer;
 }
 .video-play:hover { border-color: var(--accent); }
-.video-title { font-family: var(--font-serif); color: var(--ink); }
+.video-title { font-family: var(--font-head); font-weight: 500; color: var(--ink); }
+.video-start { color: var(--ink-soft); }
 
-/* Project facts: Role / Tools / Credits (FR-07) */
+/* Project facts: What I did / Role / Tools / Credits (FR-07) */
+.project .label + .plain-list { margin-top: var(--space-1); }
+.project p.label { margin: var(--space-3) 0 0; }
 .facts {
   margin: var(--space-3) 0 var(--space-3);
   border-top: 1px solid var(--rule);
@@ -594,8 +590,9 @@ main {
   border-bottom: 1px solid var(--rule);
 }
 .facts dt {
+  font-family: var(--font-mono);
   font-size: var(--text-label);
-  letter-spacing: 0.14em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--ink-soft);
   padding-top: 0.25rem;
