@@ -1,6 +1,6 @@
 /* Language engine — FR-02, FR-12, NFR-08, NFR-10.
    How it works:
-   - Texts live in /i18n/kk.js, ru.js, en.js (one flat object per language).
+   - Texts live in /i18n/kz.js, ru.js, en.js (one flat object per language).
    - In HTML, an element with data-i18n="key" gets its text from the current language.
    - data-i18n-attr="aria-label:key; alt:key2" fills attributes the same way.
    - The English text is also written inside the HTML, so the page still reads

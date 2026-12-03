@@ -161,13 +161,16 @@
   });
 
   /* ---------- 6. Click-to-load videos (FR-06, NFR-06) ----------
-     <div class="video" data-video-id="ID" data-video-title="key"> becomes a play
-     button plus a plain YouTube link. The iframe (youtube-nocookie.com) is
+     <div class="video" data-video-id="ID" data-video-start="SECONDS" data-video-title="key">
+     becomes a play button plus a plain YouTube link. data-video-start (optional)
+     starts the video at the moment where Nurdana appears. The iframe (youtube-nocookie.com) is
      created only after the click, so nothing loads from YouTube before that. */
   document.querySelectorAll(".video[data-video-id]").forEach(function (box) {
     var id = box.getAttribute("data-video-id");
     if (!/^[\w-]{6,20}$/.test(id)) return;
     var titleKey = box.getAttribute("data-video-title");
+    var start = parseInt(box.getAttribute("data-video-start"), 10) || 0;
+    var startText = Math.floor(start / 60) + ":" + ("0" + (start % 60)).slice(-2);
 
     var play = document.createElement("button");
     play.type = "button";
@@ -183,10 +186,20 @@
       title.textContent = i18n.t(titleKey) || "";
       play.appendChild(title);
     }
+    if (start) {
+      var from = document.createElement("span");
+      from.className = "video-start label";
+      var fromLabel = document.createElement("span");
+      fromLabel.setAttribute("data-i18n", "video.start");
+      fromLabel.textContent = i18n.t("video.start");
+      from.appendChild(fromLabel);
+      from.appendChild(document.createTextNode(" " + startText));
+      play.appendChild(from);
+    }
 
     var link = document.createElement("a");
     link.className = "text-link";
-    link.href = "https://www.youtube.com/watch?v=" + id;
+    link.href = "https://www.youtube.com/watch?v=" + id + (start ? "&t=" + start + "s" : "");
     link.target = "_blank";
     link.rel = "noopener noreferrer";
     link.setAttribute("data-external", "");
@@ -206,7 +219,7 @@
 
     play.addEventListener("click", function () {
       var frame = document.createElement("iframe");
-      frame.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1";
+      frame.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1" + (start ? "&start=" + start : "");
       frame.title = play.textContent;
       frame.allow = "autoplay; encrypted-media; picture-in-picture";
       frame.allowFullscreen = true;

@@ -6,10 +6,10 @@
   <!-- FR-12: title and description are translated by js/i18n.js -->
   <title data-i18n="home.meta.title">Nurdana Mukatay — A creative mind in a digital world</title>
   <meta name="description" data-i18n-attr="content:home.meta.description" content="Personal website of Nurdana Mukatay, a third-year Information Systems student at KBTU: creativity, dance, technology and AR/VR.">
-  <!-- Fonts: Noto Serif and Inter (SIL Open Font License), with Cyrillic and Kazakh letters -->
+  <!-- Fonts: IBM Plex Sans and IBM Plex Mono (SIL Open Font License), with Cyrillic and Kazakh letters -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Noto+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -19,7 +19,6 @@
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="index.html" aria-label="Nurdana Mukatay, home page" data-i18n-attr="aria-label:brand.aria">
-        <span class="brand-mark" aria-hidden="true">NM</span>
         <span class="brand-name" aria-hidden="true" data-i18n="site.name">Nurdana Mukatay</span>
       </a>
 
@@ -39,7 +38,7 @@
       </nav>
 
       <div class="lang-switch" role="group" aria-label="Language" data-i18n-attr="aria-label:lang.aria">
-        <button type="button" data-set-lang="kk" lang="kk" aria-pressed="false">KK<span class="vh"> Қазақша</span></button>
+        <button type="button" data-set-lang="kk" lang="kk" aria-pressed="false">KZ<span class="vh"> Қазақша</span></button>
         <button type="button" data-set-lang="ru" lang="ru" aria-pressed="false">RU<span class="vh"> Русский</span></button>
         <button type="button" data-set-lang="en" lang="en" aria-pressed="true">EN<span class="vh"> English</span></button>
       </div>
@@ -98,13 +97,11 @@
         </div>
       </div>
 
-      <!-- Portrait: placeholder until the photo is added.
-           Replace the whole <div class="portrait-placeholder"> with:
-           <img src="assets/img/portrait.jpg" width="720" height="900" alt="..." data-i18n-attr="alt:home.portrait.alt"> -->
+      <!-- Portrait (FR-01, AC-19) -->
       <figure class="portrait">
-        <div class="portrait-placeholder">
-          <span class="label" data-i18n="home.portrait">Portrait — photo will be added</span>
-        </div>
+        <img src="assets/img/portrait.jpg" width="1050" height="1400"
+             alt="Portrait of Nurdana Mukatay in a black top against a light wall"
+             data-i18n-attr="alt:home.portrait.alt">
       </figure>
     </section>
 
@@ -127,7 +124,7 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <p><span data-i18n="footer.privacy">This site has no forms, cookies or analytics. Your language choice is saved only in your own browser.</span> <a class="text-link" href="ahead.html#privacy" data-i18n="footer.privacylink">Privacy statement</a></p>
-      <p><span>© 2026</span> <span data-i18n="footer.made">Made by Nurdana Mukatay with an AI coding assistant, as a KBTU Software Engineering assignment.</span></p>
+      <p><span>© 2026</span> <span data-i18n="footer.made">Made by Nurdana Mukatay with Claude Code, as a KBTU Software Engineering assignment.</span></p>
       <a class="text-link footer-top" href="#main" data-i18n="footer.top">Back to top</a>
     </div>
   </footer>
@@ -135,7 +132,7 @@
   <script src="js/config.js" defer></script>
   <script src="i18n/en.js" defer></script>
   <script src="i18n/ru.js" defer></script>
-  <script src="i18n/kk.js" defer></script>
+  <script src="i18n/kz.js" defer></script>
   <script src="js/i18n.js" defer></script>
   <script src="js/main.js" defer></script>
 </body>

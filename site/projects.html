@@ -6,10 +6,10 @@
   <!-- FR-12: title and description are translated by js/i18n.js -->
   <title data-i18n="projects.meta.title">Games &amp; AR/VR — Nurdana Mukatay</title>
   <meta name="description" data-i18n-attr="content:projects.meta.description" content="Small Unity AR/VR projects by Nurdana Mukatay: purpose, her role, tools and screenshots.">
-  <!-- Fonts: Noto Serif and Inter (SIL Open Font License), with Cyrillic and Kazakh letters -->
+  <!-- Fonts: IBM Plex Sans and IBM Plex Mono (SIL Open Font License), with Cyrillic and Kazakh letters -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Noto+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -19,7 +19,6 @@
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="index.html" aria-label="Nurdana Mukatay, home page" data-i18n-attr="aria-label:brand.aria">
-        <span class="brand-mark" aria-hidden="true">NM</span>
         <span class="brand-name" aria-hidden="true" data-i18n="site.name">Nurdana Mukatay</span>
       </a>
 
@@ -39,7 +38,7 @@
       </nav>
 
       <div class="lang-switch" role="group" aria-label="Language" data-i18n-attr="aria-label:lang.aria">
-        <button type="button" data-set-lang="kk" lang="kk" aria-pressed="false">KK<span class="vh"> Қазақша</span></button>
+        <button type="button" data-set-lang="kk" lang="kk" aria-pressed="false">KZ<span class="vh"> Қазақша</span></button>
         <button type="button" data-set-lang="ru" lang="ru" aria-pressed="false">RU<span class="vh"> Русский</span></button>
         <button type="button" data-set-lang="en" lang="en" aria-pressed="true">EN<span class="vh"> English</span></button>
       </div>
@@ -53,55 +52,110 @@
       <p class="lead" data-i18n="projects.lead">Small projects I made in Unity during the Augmented and Virtual Reality course: models, scripts and scene design.</p>
     </header>
 
+    <!-- FR-07: three Unity projects, each with purpose, role, tools, credits and screenshots -->
     <section class="section project reveal" id="project-1" aria-labelledby="project-1-title">
       <span class="section-num label">01</span>
-      <!-- TODO project 1: title, description, role, tools, credits, 2–4 screenshots -->
-      <h2 id="project-1-title" data-i18n="proj.tbd.title">Project title — to be added</h2>
+      <h2 id="project-1-title" data-i18n="p1.title">Interactive AR: Discover Kazakh Culture</h2>
       <div>
-        <p data-i18n="proj.tbd.text">Description will be added.</p>
+        <p data-i18n="p1.text">An AR scene with a yurt, a horse, a dombra, a carpet and a samovar. I wanted my project to show a little of Kazakh culture, so I made it the main theme.</p>
+        <p class="label" data-i18n="proj.did">What I did</p>
+        <ul class="plain-list">
+          <li data-i18n="p1.did.1">Set up the scene and the free 3D models from Sketchfab.</li>
+          <li data-i18n="p1.did.2">Click on the horse to play its animation.</li>
+          <li data-i18n="p1.did.3">Click on a model to start the music.</li>
+          <li data-i18n="p1.did.4">A “Discover Kazakh Culture” button that opens a website.</li>
+          <li data-i18n="p1.did.5">An interactive samovar that you can rotate, move and scale.</li>
+        </ul>
         <dl class="facts">
-          <div><dt data-i18n="proj.role">My role</dt><dd data-i18n="proj.tbd">to be added</dd></div>
-          <div><dt data-i18n="proj.tools">Tools</dt><dd>Unity</dd></div>
-          <div><dt data-i18n="proj.credits">Third-party assets</dt><dd data-i18n="proj.tbd">to be added</dd></div>
+          <div><dt data-i18n="proj.role">My role</dt><dd data-i18n="p1.role">Everything in the project: scene, models, scripts and interactions.</dd></div>
+          <div><dt data-i18n="proj.tools">Tools</dt><dd>Unity, C#</dd></div>
+          <div><dt data-i18n="proj.credits">Third-party assets</dt><dd><span data-i18n="p1.credits">Free, publicly available 3D models from</span> <a class="text-link" href="https://sketchfab.com" target="_blank" rel="noopener noreferrer" data-external>Sketchfab<span class="vh" data-i18n="ext.newtab">(opens in a new tab)</span></a></dd></div>
         </dl>
       </div>
       <div class="gallery gallery--shots wide">
-        <figure class="media"><div class="media-placeholder media-placeholder--shot"><span class="label" data-i18n="placeholder.shot">Screenshot will be added</span></div></figure>
-        <figure class="media"><div class="media-placeholder media-placeholder--shot"><span class="label" data-i18n="placeholder.shot">Screenshot will be added</span></div></figure>
+        <figure class="media">
+          <img src="assets/img/ar-interactive-1.jpg" width="1159" height="624" loading="lazy"
+               alt="Unity editor with the AR scene of a yurt, a horse and a samovar on a grass base, shown over the camera image, with sliders for move, rotate and scale"
+               data-i18n-attr="alt:p1.shot1.alt">
+          <figcaption class="label" data-i18n="p1.shot1.caption">The AR scene running over the camera image</figcaption>
+        </figure>
+        <figure class="media">
+          <img src="assets/img/ar-interactive-2.jpg" width="1280" height="832" loading="lazy"
+               alt="Unity scene view with a horse, a yurt, a dombra, a samovar, a carpet and a red “Discover Kazakh Culture” button"
+               data-i18n-attr="alt:p1.shot2.alt">
+          <figcaption class="label" data-i18n="p1.shot2.caption">The scene in the Unity editor</figcaption>
+        </figure>
       </div>
     </section>
     <section class="section project reveal" id="project-2" aria-labelledby="project-2-title">
       <span class="section-num label">02</span>
-      <!-- TODO project 2: title, description, role, tools, credits, 2–4 screenshots -->
-      <h2 id="project-2-title" data-i18n="proj.tbd.title">Project title — to be added</h2>
+      <h2 id="project-2-title" data-i18n="p2.title">AR Foundation: Marshall in my room</h2>
       <div>
-        <p data-i18n="proj.tbd.text">Description will be added.</p>
+        <p data-i18n="p2.text">A mobile AR app: a 3D model of the character Marshall appears in the real room through the phone camera, and you can rotate, move and resize it yourself.</p>
+        <p class="label" data-i18n="proj.did">What I did</p>
+        <ul class="plain-list">
+          <li data-i18n="p2.did.1">Set up the 3D model correctly and wrote the scripts.</li>
+          <li data-i18n="p2.did.2">Learned to work with Xcode to build and open the app on a phone.</li>
+          <li data-i18n="p2.did.3">Made the model interactive: rotate, move and scale with your fingers.</li>
+        </ul>
         <dl class="facts">
-          <div><dt data-i18n="proj.role">My role</dt><dd data-i18n="proj.tbd">to be added</dd></div>
-          <div><dt data-i18n="proj.tools">Tools</dt><dd>Unity</dd></div>
-          <div><dt data-i18n="proj.credits">Third-party assets</dt><dd data-i18n="proj.tbd">to be added</dd></div>
+          <div><dt data-i18n="proj.role">My role</dt><dd data-i18n="p2.role">Everything in the project: model set-up, scripts and the build for the phone.</dd></div>
+          <div><dt data-i18n="proj.tools">Tools</dt><dd>Unity, AR Foundation, C#, Xcode</dd></div>
+          <div><dt data-i18n="proj.credits">Third-party assets</dt><dd><span data-i18n="p2.credits">3D model of Marshall, a PAW Patrol character, freely available on</span> <a class="text-link" href="https://sketchfab.com" target="_blank" rel="noopener noreferrer" data-external>Sketchfab<span class="vh" data-i18n="ext.newtab">(opens in a new tab)</span></a></dd></div>
         </dl>
       </div>
       <div class="gallery gallery--shots wide">
-        <figure class="media"><div class="media-placeholder media-placeholder--shot"><span class="label" data-i18n="placeholder.shot">Screenshot will be added</span></div></figure>
-        <figure class="media"><div class="media-placeholder media-placeholder--shot"><span class="label" data-i18n="placeholder.shot">Screenshot will be added</span></div></figure>
+        <figure class="media">
+          <img src="assets/img/ar-foundation-1.jpg" width="1280" height="832" loading="lazy"
+               alt="Unity editor with a 3D model of the dog Marshall in a red helmet, seen from the side"
+               data-i18n-attr="alt:p2.shot1.alt">
+          <figcaption class="label" data-i18n="p2.shot1.caption">The Marshall model, side view</figcaption>
+        </figure>
+        <figure class="media">
+          <img src="assets/img/ar-foundation-2.jpg" width="1280" height="832" loading="lazy"
+               alt="Unity editor with the 3D model of Marshall seen from the front"
+               data-i18n-attr="alt:p2.shot2.alt">
+          <figcaption class="label" data-i18n="p2.shot2.caption">The Marshall model, front view</figcaption>
+        </figure>
+        <figure class="media">
+          <img src="assets/img/ar-foundation-3.jpg" width="1230" height="596" loading="lazy"
+               alt="Phone screen showing five Marshall models placed on the floor of a real room"
+               data-i18n-attr="alt:p2.shot3.alt">
+          <figcaption class="label" data-i18n="p2.shot3.caption">The app on a phone: models placed in a real room</figcaption>
+        </figure>
       </div>
     </section>
     <section class="section project reveal" id="project-3" aria-labelledby="project-3-title">
       <span class="section-num label">03</span>
-      <!-- TODO project 3: title, description, role, tools, credits, 2–4 screenshots -->
-      <h2 id="project-3-title" data-i18n="proj.tbd.title">Project title — to be added</h2>
+      <h2 id="project-3-title" data-i18n="p3.title">VR: gallery with hands</h2>
       <div>
-        <p data-i18n="proj.tbd.text">Description will be added.</p>
+        <p data-i18n="p3.text">My first VR project: a small gallery scene where you see your own hands, move around and shoot at targets.</p>
+        <p class="label" data-i18n="proj.did">What I did</p>
+        <ul class="plain-list">
+          <li data-i18n="p3.did.1">Chose a small scene and set up the hands and controllers.</li>
+          <li data-i18n="p3.did.2">Wrote C# scripts for interactivity.</li>
+          <li data-i18n="p3.did.3">Made a gun and set up the models with physics, so shots really hit the targets.</li>
+          <li data-i18n="p3.did.4">VR interactions, movement and UI.</li>
+        </ul>
         <dl class="facts">
-          <div><dt data-i18n="proj.role">My role</dt><dd data-i18n="proj.tbd">to be added</dd></div>
-          <div><dt data-i18n="proj.tools">Tools</dt><dd>Unity</dd></div>
-          <div><dt data-i18n="proj.credits">Third-party assets</dt><dd data-i18n="proj.tbd">to be added</dd></div>
+          <div><dt data-i18n="proj.role">My role</dt><dd data-i18n="p3.role">Everything in the project: scene, hands and controllers, scripts and physics.</dd></div>
+          <div><dt data-i18n="proj.tools">Tools</dt><dd>Unity, XR Interaction Toolkit, C#</dd></div>
+          <div><dt data-i18n="proj.credits">Third-party assets</dt><dd><span data-i18n="p3.credits">Free, publicly available 3D models from</span> <a class="text-link" href="https://sketchfab.com" target="_blank" rel="noopener noreferrer" data-external>Sketchfab<span class="vh" data-i18n="ext.newtab">(opens in a new tab)</span></a></dd></div>
         </dl>
       </div>
       <div class="gallery gallery--shots wide">
-        <figure class="media"><div class="media-placeholder media-placeholder--shot"><span class="label" data-i18n="placeholder.shot">Screenshot will be added</span></div></figure>
-        <figure class="media"><div class="media-placeholder media-placeholder--shot"><span class="label" data-i18n="placeholder.shot">Screenshot will be added</span></div></figure>
+        <figure class="media">
+          <img src="assets/img/vr-1.jpg" width="1280" height="832" loading="lazy"
+               alt="Unity scene view of a modern gallery building with a glass wall and skylights"
+               data-i18n-attr="alt:p3.shot1.alt">
+          <figcaption class="label" data-i18n="p3.shot1.caption">The gallery scene in the Unity editor</figcaption>
+        </figure>
+        <figure class="media">
+          <img src="assets/img/vr-2.jpg" width="1280" height="832" loading="lazy"
+               alt="VR view with two virtual hands in front of four glass bottles on a table"
+               data-i18n-attr="alt:p3.shot2.alt">
+          <figcaption class="label" data-i18n="p3.shot2.caption">In VR: hands and bottles as targets</figcaption>
+        </figure>
       </div>
     </section>
   </main>
@@ -109,7 +163,7 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <p><span data-i18n="footer.privacy">This site has no forms, cookies or analytics. Your language choice is saved only in your own browser.</span> <a class="text-link" href="ahead.html#privacy" data-i18n="footer.privacylink">Privacy statement</a></p>
-      <p><span>© 2026</span> <span data-i18n="footer.made">Made by Nurdana Mukatay with an AI coding assistant, as a KBTU Software Engineering assignment.</span></p>
+      <p><span>© 2026</span> <span data-i18n="footer.made">Made by Nurdana Mukatay with Claude Code, as a KBTU Software Engineering assignment.</span></p>
       <a class="text-link footer-top" href="#main" data-i18n="footer.top">Back to top</a>
     </div>
   </footer>
@@ -117,7 +171,7 @@
   <script src="js/config.js" defer></script>
   <script src="i18n/en.js" defer></script>
   <script src="i18n/ru.js" defer></script>
-  <script src="i18n/kk.js" defer></script>
+  <script src="i18n/kz.js" defer></script>
   <script src="js/i18n.js" defer></script>
   <script src="js/main.js" defer></script>
 </body>
