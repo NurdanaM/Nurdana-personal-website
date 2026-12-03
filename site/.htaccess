@@ -1,0 +1,3 @@
+# InfinityFree / Apache settings (FR-13, NFR-08)
+AddDefaultCharset UTF-8
+ErrorDocument 404 /404.html

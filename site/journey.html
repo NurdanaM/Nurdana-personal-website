@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- FR-12: title and description are translated by js/i18n.js -->
+  <title data-i18n="journey.meta.title">Journey — Nurdana Mukatay</title>
+  <meta name="description" data-i18n-attr="content:journey.meta.description" content="Education of Nurdana Mukatay: School-Gymnasium No. 177, olympiad results, Information Systems at KBTU and five selected subjects.">
+  <!-- Fonts: Noto Serif and Inter (SIL Open Font License), with Cyrillic and Kazakh letters -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Noto+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <!-- Shared header (FR-02, FR-11): same on every page, only aria-current changes -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Nurdana Mukatay, home page" data-i18n-attr="aria-label:brand.aria">
+        <span class="brand-mark" aria-hidden="true">NM</span>
+        <span class="brand-name" aria-hidden="true" data-i18n="site.name">Nurdana Mukatay</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span data-menu-label>Menu</span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main" data-i18n-attr="aria-label:nav.aria">
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="about.html" data-i18n="nav.about">About</a></li>
+          <li><a href="journey.html" aria-current="page" data-i18n="nav.journey">Journey</a></li>
+          <li><a href="beyond.html" data-i18n="nav.beyond">Beyond the Classroom</a></li>
+          <li><a href="projects.html" data-i18n="nav.projects">Games &amp; AR/VR</a></li>
+          <li><a href="ahead.html" data-i18n="nav.ahead">Looking Ahead</a></li>
+        </ul>
+      </nav>
+
+      <div class="lang-switch" role="group" aria-label="Language" data-i18n-attr="aria-label:lang.aria">
+        <button type="button" data-set-lang="kk" lang="kk" aria-pressed="false">KK<span class="vh"> Қазақша</span></button>
+        <button type="button" data-set-lang="ru" lang="ru" aria-pressed="false">RU<span class="vh"> Русский</span></button>
+        <button type="button" data-set-lang="en" lang="en" aria-pressed="true">EN<span class="vh"> English</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- FR-04: education timeline with achievements (no grades, no document scans) -->
+    <header class="page-head">
+      <p class="label" data-i18n="journey.kicker">Journey</p>
+      <h1 data-i18n="journey.title">From school to KBTU</h1>
+      <p class="lead" data-i18n="journey.lead">How I came from school to Information Systems at KBTU: the school, the olympiads and the subjects that gave me the most.</p>
+    </header>
+
+    <section class="section  reveal" id="timeline" aria-labelledby="timeline-title">
+      <span class="section-num label" data-i18n="journey.time.num">01</span>
+      <h2 id="timeline-title" data-i18n="journey.time.title">Timeline</h2>
+      <ol class="timeline">
+        <li class="tl-item">
+          <p class="tl-date label" data-i18n="t.school.date">School</p>
+          <div class="tl-body">
+            <h3 data-i18n="t.school.title">KGU “School-Gymnasium No. 177”</h3>
+            <p data-i18n="t.school.text">Mathematics and physics were among my strongest subjects. I studied English and took part in language olympiads.</p>
+          </div>
+        </li>
+        <li class="tl-item">
+          <p class="tl-date label">2018</p>
+          <div class="tl-body">
+            <h3 data-i18n="t.2018.title">Online English olympiad</h3>
+            <p data-i18n="t.2018.text">1st place.</p>
+          </div>
+        </li>
+        <li class="tl-item">
+          <p class="tl-date label">2019</p>
+          <div class="tl-body">
+            <h3 data-i18n="t.2019.title">Polyglot olympiad</h3>
+            <p data-i18n="t.2019.text">2nd place, as part of a team.</p>
+          </div>
+        </li>
+        <li class="tl-item">
+          <p class="tl-date label">2021</p>
+          <div class="tl-body">
+            <h3 data-i18n="t.2021.title">Scientific project competition “Ғылыми жоба”</h3>
+            <p data-i18n="t.2021.text">I took part with a project presented in English and received a diploma of the 3rd degree at the city stage.</p>
+          </div>
+        </li>
+        <li class="tl-item">
+          <p class="tl-date label">2022</p>
+          <div class="tl-body">
+            <h3 data-i18n="t.2022.title">English olympiad, district stage</h3>
+            <p data-i18n="t.2022.text">Diploma of the 3rd degree, in grade 9.</p>
+          </div>
+        </li>
+        <li class="tl-item">
+          <p class="tl-date label" data-i18n="t.grad.date">Graduation</p>
+          <div class="tl-body">
+            <h3 data-i18n="t.grad.title">Altyn Belgi</h3>
+            <p data-i18n="t.grad.text">I graduated from school with the Altyn Belgi distinction.</p>
+          </div>
+        </li>
+        <li class="tl-item">
+          <p class="tl-date label" data-i18n="t.kbtu.date">Now</p>
+          <div class="tl-body">
+            <h3 data-i18n="t.kbtu.title">Kazakhstan-British Technical University</h3>
+            <p data-i18n="t.kbtu.text">Third year of Information Systems, School of Information Technology and Engineering.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section  reveal" id="subjects" aria-labelledby="subjects-title">
+      <span class="section-num label" data-i18n="journey.subj.num">02</span>
+      <h2 id="subjects-title" data-i18n="journey.subj.title">Five subjects that gave me something</h2>
+      <div>
+        <p data-i18n="journey.subj.intro">Not every course, only the five that gave me the most. Select a subject to read more.</p>
+        <!-- FR-05: five subjects; each title opens a short info panel (dialog) -->
+        <ul class="subjects">
+        <li class="subject">
+          <h3><button type="button" class="info-trigger" data-dialog="dlg-oop" aria-haspopup="dialog" data-i18n="subj.oop.title">Object-Oriented Programming and Design</button></h3>
+          <p data-i18n="subj.oop.short">My first real experience of writing code.</p>
+        </li>
+        <li class="subject">
+          <h3><button type="button" class="info-trigger" data-dialog="dlg-web" aria-haspopup="dialog" data-i18n="subj.web.title">Web Development</button></h3>
+          <p data-i18n="subj.web.short">Web languages and FilmSpace, my first team project.</p>
+        </li>
+        <li class="subject">
+          <h3><button type="button" class="info-trigger" data-dialog="dlg-arvr" aria-haspopup="dialog" data-i18n="subj.arvr.title">Augmented and Virtual Reality</button></h3>
+          <p data-i18n="subj.arvr.short">Working in Unity: models, scripts and scene design.</p>
+        </li>
+        <li class="subject">
+          <h3><button type="button" class="info-trigger" data-dialog="dlg-se" aria-haspopup="dialog" data-i18n="subj.se.title">Software Engineering</button></h3>
+          <p data-i18n="subj.se.short">Knowledge that really helps in real life, plus AI and prompt engineering.</p>
+        </li>
+        <li class="subject">
+          <h3><button type="button" class="info-trigger" data-dialog="dlg-ea" aria-haspopup="dialog" data-i18n="subj.ea.title">Enterprise Architecture</button></h3>
+          <p data-i18n="subj.ea.short">Real cases that showed me how enterprise architecture works.</p>
+        </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Info panels: close with Esc or the Close button; focus returns to the subject -->
+    <dialog id="dlg-oop" class="info-panel" aria-labelledby="dlg-oop-title">
+      <h2 id="dlg-oop-title" data-i18n="subj.oop.title">Object-Oriented Programming and Design</h2>
+      <p data-i18n="subj.oop.full">This course was my first real experience of writing code. I found that I enjoy reading code and drawing diagrams.</p>
+      <button type="button" class="info-close" data-dialog-close data-i18n="info.close">Close</button>
+    </dialog>
+    <dialog id="dlg-web" class="info-panel" aria-labelledby="dlg-web-title">
+      <h2 id="dlg-web-title" data-i18n="subj.web.title">Web Development</h2>
+      <p data-i18n="subj.web.full">I learned several web languages and what each of them is for. The course ended with a full team project, FilmSpace, my first group work. In it I did the backend, took part in the design and created the logic. It taught me responsibility and how to work with new people.</p>
+      <button type="button" class="info-close" data-dialog-close data-i18n="info.close">Close</button>
+    </dialog>
+    <dialog id="dlg-arvr" class="info-panel" aria-labelledby="dlg-arvr-title">
+      <h2 id="dlg-arvr-title" data-i18n="subj.arvr.title">Augmented and Virtual Reality</h2>
+      <p data-i18n="subj.arvr.full">I learned to work in Unity with 3D models, scripts and scene design, and made several small projects. Some of them are on the Games &amp; AR/VR page.</p>
+      <button type="button" class="info-close" data-dialog-close data-i18n="info.close">Close</button>
+    </dialog>
+    <dialog id="dlg-se" class="info-panel" aria-labelledby="dlg-se-title">
+      <h2 id="dlg-se-title" data-i18n="subj.se.title">Software Engineering</h2>
+      <p data-i18n="subj.se.full">What I liked most is how much of this course is useful in real life. I also learned more about AI and prompt engineering. The Smart Campus Room Availability Checker was part of this course: it shows which rooms are free and filters them by capacity and equipment.</p>
+      <button type="button" class="info-close" data-dialog-close data-i18n="info.close">Close</button>
+    </dialog>
+    <dialog id="dlg-ea" class="info-panel" aria-labelledby="dlg-ea-title">
+      <h2 id="dlg-ea-title" data-i18n="subj.ea.title">Enterprise Architecture</h2>
+      <p data-i18n="subj.ea.full">I remember the many interesting real-life cases from our practice lessons. They helped me understand how enterprise architecture works in real organizations, not only in theory.</p>
+      <button type="button" class="info-close" data-dialog-close data-i18n="info.close">Close</button>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><span data-i18n="footer.privacy">This site has no forms, cookies or analytics. Your language choice is saved only in your own browser.</span> <a class="text-link" href="ahead.html#privacy" data-i18n="footer.privacylink">Privacy statement</a></p>
+      <p><span>© 2026</span> <span data-i18n="footer.made">Made by Nurdana Mukatay with an AI coding assistant, as a KBTU Software Engineering assignment.</span></p>
+      <a class="text-link footer-top" href="#main" data-i18n="footer.top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="js/config.js" defer></script>
+  <script src="i18n/en.js" defer></script>
+  <script src="i18n/ru.js" defer></script>
+  <script src="i18n/kk.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

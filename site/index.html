@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- FR-12: title and description are translated by js/i18n.js -->
+  <title data-i18n="home.meta.title">Nurdana Mukatay — A creative mind in a digital world</title>
+  <meta name="description" data-i18n-attr="content:home.meta.description" content="Personal website of Nurdana Mukatay, a third-year Information Systems student at KBTU: creativity, dance, technology and AR/VR.">
+  <!-- Fonts: Noto Serif and Inter (SIL Open Font License), with Cyrillic and Kazakh letters -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Noto+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <!-- Shared header (FR-02, FR-11): same on every page, only aria-current changes -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Nurdana Mukatay, home page" data-i18n-attr="aria-label:brand.aria">
+        <span class="brand-mark" aria-hidden="true">NM</span>
+        <span class="brand-name" aria-hidden="true" data-i18n="site.name">Nurdana Mukatay</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span data-menu-label>Menu</span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main" data-i18n-attr="aria-label:nav.aria">
+        <ul>
+          <li><a href="index.html" aria-current="page" data-i18n="nav.home">Home</a></li>
+          <li><a href="about.html" data-i18n="nav.about">About</a></li>
+          <li><a href="journey.html" data-i18n="nav.journey">Journey</a></li>
+          <li><a href="beyond.html" data-i18n="nav.beyond">Beyond the Classroom</a></li>
+          <li><a href="projects.html" data-i18n="nav.projects">Games &amp; AR/VR</a></li>
+          <li><a href="ahead.html" data-i18n="nav.ahead">Looking Ahead</a></li>
+        </ul>
+      </nav>
+
+      <div class="lang-switch" role="group" aria-label="Language" data-i18n-attr="aria-label:lang.aria">
+        <button type="button" data-set-lang="kk" lang="kk" aria-pressed="false">KK<span class="vh"> Қазақша</span></button>
+        <button type="button" data-set-lang="ru" lang="ru" aria-pressed="false">RU<span class="vh"> Русский</span></button>
+        <button type="button" data-set-lang="en" lang="en" aria-pressed="true">EN<span class="vh"> English</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- FR-01: name, short intro, portrait, language selector (in the header) -->
+    <section class="home-hero" aria-labelledby="home-title">
+      <div class="home-text">
+        <p class="label" data-i18n="home.kicker">Information Systems · KBTU</p>
+        <h1 id="home-title" data-i18n="site.name">Nurdana Mukatay</h1>
+        <p class="tagline" data-i18n="home.tagline">A creative mind in a digital world</p>
+
+        <p data-i18n="home.intro.1">I’m a third-year Information Systems student at Kazakhstan-British Technical University (KBTU), in the School of Information Technology and Engineering.</p>
+        <p data-i18n="home.intro.2">Two things meet in my life: creativity and technology. Dance has been part of it since childhood. At university I wrote my first real code, worked on a team web project and built small AR/VR scenes in Unity.</p>
+        <p data-i18n="home.intro.3">I haven’t chosen one path yet. I’m still exploring, with a special interest in game development and immersive technologies.</p>
+
+        <p class="home-more"><a class="text-link" href="about.html" data-i18n="home.more">More about me</a></p>
+
+        <!-- Icon links (section 6). Email is built from js/config.js on click. -->
+        <div class="icon-row-wrap">
+          <h2 class="label" data-i18n="home.links.title">Find me</h2>
+          <ul class="icon-row">
+            <li>
+              <a class="icon-link" href="https://github.com/NurdanaM" target="_blank" rel="noopener noreferrer" data-external
+                 aria-label="GitHub profile (opens in a new tab)" data-i18n-attr="aria-label:icon.github.aria">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true" focusable="false">
+                  <circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="8" r="2"/>
+                  <path d="M6 7v10M18 10c0 4-5 4-10.5 7.5"/>
+                </svg>
+                <span class="icon-label" aria-hidden="true" data-i18n="icon.github.label">GitHub</span>
+              </a>
+            </li>
+            <li>
+              <a class="icon-link" href="https://www.instagram.com/nurdanaam/" target="_blank" rel="noopener noreferrer" data-external
+                 aria-label="Instagram profile (opens in a new tab)" data-i18n-attr="aria-label:icon.instagram.aria">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false">
+                  <rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/>
+                  <circle cx="17" cy="7" r="0.6" fill="currentColor"/>
+                </svg>
+                <span class="icon-label" aria-hidden="true" data-i18n="icon.instagram.label">Instagram</span>
+              </a>
+            </li>
+            <li>
+              <button class="icon-link icon-link--email" type="button" data-email-reveal aria-expanded="false" aria-controls="email-output"
+                      aria-label="Email: click to reveal the address" data-i18n-attr="aria-label:icon.email.aria">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <rect x="3" y="5.5" width="18" height="13" rx="1"/><path d="M3.5 6.5 12 13l8.5-6.5"/>
+                </svg>
+                <span class="icon-label icon-label--always" aria-hidden="true" data-i18n="icon.email.label">click to reveal</span>
+              </button>
+            </li>
+          </ul>
+          <p id="email-output" class="email-output" data-email-output aria-live="polite"></p>
+        </div>
+      </div>
+
+      <!-- Portrait: placeholder until the photo is added.
+           Replace the whole <div class="portrait-placeholder"> with:
+           <img src="assets/img/portrait.jpg" width="720" height="900" alt="..." data-i18n-attr="alt:home.portrait.alt"> -->
+      <figure class="portrait">
+        <div class="portrait-placeholder">
+          <span class="label" data-i18n="home.portrait">Portrait — photo will be added</span>
+        </div>
+      </figure>
+    </section>
+
+    <section class="section reveal" aria-labelledby="sides-title">
+      <span class="section-num label" data-i18n="home.sides.num">01</span>
+      <h2 id="sides-title" data-i18n="home.sides.title">Two sides</h2>
+      <div class="sides">
+        <div class="side">
+          <h3 data-i18n="home.sides.creative.title">Creativity</h3>
+          <p data-i18n="home.sides.creative.text">Dance and music, creative projects and visual expression.</p>
+        </div>
+        <div class="side">
+          <h3 data-i18n="home.sides.tech.title">Technology</h3>
+          <p data-i18n="home.sides.tech.text">Code, digital products, games and interactive experiences in AR/VR.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><span data-i18n="footer.privacy">This site has no forms, cookies or analytics. Your language choice is saved only in your own browser.</span> <a class="text-link" href="ahead.html#privacy" data-i18n="footer.privacylink">Privacy statement</a></p>
+      <p><span>© 2026</span> <span data-i18n="footer.made">Made by Nurdana Mukatay with an AI coding assistant, as a KBTU Software Engineering assignment.</span></p>
+      <a class="text-link footer-top" href="#main" data-i18n="footer.top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="js/config.js" defer></script>
+  <script src="i18n/en.js" defer></script>
+  <script src="i18n/ru.js" defer></script>
+  <script src="i18n/kk.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

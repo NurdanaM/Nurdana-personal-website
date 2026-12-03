@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- FR-12: title and description are translated by js/i18n.js -->
+  <title data-i18n="about.meta.title">About — Nurdana Mukatay</title>
+  <meta name="description" data-i18n-attr="content:about.meta.description" content="About Nurdana Mukatay: personality, languages, the two sides of creativity and technology, interests and values.">
+  <!-- Fonts: Noto Serif and Inter (SIL Open Font License), with Cyrillic and Kazakh letters -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Noto+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <!-- Shared header (FR-02, FR-11): same on every page, only aria-current changes -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Nurdana Mukatay, home page" data-i18n-attr="aria-label:brand.aria">
+        <span class="brand-mark" aria-hidden="true">NM</span>
+        <span class="brand-name" aria-hidden="true" data-i18n="site.name">Nurdana Mukatay</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span data-menu-label>Menu</span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main" data-i18n-attr="aria-label:nav.aria">
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="about.html" aria-current="page" data-i18n="nav.about">About</a></li>
+          <li><a href="journey.html" data-i18n="nav.journey">Journey</a></li>
+          <li><a href="beyond.html" data-i18n="nav.beyond">Beyond the Classroom</a></li>
+          <li><a href="projects.html" data-i18n="nav.projects">Games &amp; AR/VR</a></li>
+          <li><a href="ahead.html" data-i18n="nav.ahead">Looking Ahead</a></li>
+        </ul>
+      </nav>
+
+      <div class="lang-switch" role="group" aria-label="Language" data-i18n-attr="aria-label:lang.aria">
+        <button type="button" data-set-lang="kk" lang="kk" aria-pressed="false">KK<span class="vh"> Қазақша</span></button>
+        <button type="button" data-set-lang="ru" lang="ru" aria-pressed="false">RU<span class="vh"> Русский</span></button>
+        <button type="button" data-set-lang="en" lang="en" aria-pressed="true">EN<span class="vh"> English</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- FR-03: About -->
+    <header class="page-head">
+      <p class="label" data-i18n="about.kicker">About</p>
+      <h1 data-i18n="about.title">About me</h1>
+      <p class="lead" data-i18n="about.lead">I’m Nurdana, a third-year Information Systems student at KBTU. Here is a little more about me than a list of courses can show.</p>
+    </header>
+
+    <section class="section reveal" aria-labelledby="who-title">
+      <span class="section-num label" data-i18n="about.who.num">01</span>
+      <h2 id="who-title" data-i18n="about.who.title">Who I am</h2>
+      <div>
+        <p data-i18n="about.who.p1">I would describe myself as responsible, organized and patient, and also creative and open to learning new things.</p>
+        <p data-i18n="about.who.p2">I enjoy teamwork when people share a common vision. In group projects I often take on the organizing: I plan the tasks and share out the work, so everyone knows what to do.</p>
+      </div>
+    </section>
+
+    <section class="section reveal" aria-labelledby="lang-title">
+      <span class="section-num label" data-i18n="about.lang.num">02</span>
+      <h2 id="lang-title" data-i18n="about.lang.title">Languages and school</h2>
+      <div>
+        <p data-i18n="about.lang.p1">I have studied English since childhood, and I still enjoy learning languages.</p>
+        <p data-i18n="about.lang.p2">At school, mathematics and physics were among my strongest subjects.</p>
+      </div>
+    </section>
+
+    <section class="section reveal" aria-labelledby="sides-title">
+      <span class="section-num label" data-i18n="about.sides.num">03</span>
+      <h2 id="sides-title" data-i18n="about.sides.title">Creativity and technology</h2>
+      <div>
+        <p data-i18n="about.sides.p1">The idea behind this site is “a creative mind in a digital world”. There are two sides to me, creativity and technology, and the site shows both.</p>
+        <p data-i18n="about.sides.p2">Dance has been part of my life since childhood. At university the technical side grew: I wrote code and drew diagrams, worked with a team on a web project and built scenes in Unity.</p>
+        <p data-i18n="about.sides.p3">I haven’t chosen one career path yet. I’m still exploring.</p>
+      </div>
+    </section>
+
+    <section class="section reveal" aria-labelledby="interests-title">
+      <span class="section-num label" data-i18n="about.interests.num">04</span>
+      <h2 id="interests-title" data-i18n="about.interests.title">Interests and inspiration</h2>
+      <div>
+        <p data-i18n="about.interests.intro">What I’m interested in:</p>
+        <ul class="plain-list">
+          <li data-i18n="about.interests.1">dance and music</li>
+          <li data-i18n="about.interests.2">creative projects and visual expression</li>
+          <li data-i18n="about.interests.3">technology and digital products</li>
+          <li data-i18n="about.interests.4">game development and interactive experiences</li>
+          <li data-i18n="about.interests.5">languages</li>
+          <li data-i18n="about.interests.6">travel</li>
+          <li data-i18n="about.interests.7">new ideas and new skills</li>
+        </ul>
+        <p data-i18n="about.interests.p">Music, creative work and travel are what inspire me most.</p>
+      </div>
+    </section>
+
+    <section class="section reveal" aria-labelledby="values-title">
+      <span class="section-num label" data-i18n="about.values.num">05</span>
+      <h2 id="values-title" data-i18n="about.values.title">What I value</h2>
+      <div>
+        <p data-i18n="about.values.p1">I value flexibility and independence, the chance to travel, and working with people who share a vision.</p>
+        <p data-i18n="about.values.p2">That is why I would like an independent career in the future, possibly freelance or self-employed.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><span data-i18n="footer.privacy">This site has no forms, cookies or analytics. Your language choice is saved only in your own browser.</span> <a class="text-link" href="ahead.html#privacy" data-i18n="footer.privacylink">Privacy statement</a></p>
+      <p><span>© 2026</span> <span data-i18n="footer.made">Made by Nurdana Mukatay with an AI coding assistant, as a KBTU Software Engineering assignment.</span></p>
+      <a class="text-link footer-top" href="#main" data-i18n="footer.top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="js/config.js" defer></script>
+  <script src="i18n/en.js" defer></script>
+  <script src="i18n/ru.js" defer></script>
+  <script src="i18n/kk.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

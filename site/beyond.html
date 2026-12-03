@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- FR-12: title and description are translated by js/i18n.js -->
+  <title data-i18n="beyond.meta.title">Beyond the Classroom — Nurdana Mukatay</title>
+  <meta name="description" data-i18n-attr="content:beyond.meta.description" content="Dance in the life of Nurdana Mukatay: studio training from 2019, a first flashmob performance on Arbat and dance video shoots.">
+  <!-- Fonts: Noto Serif and Inter (SIL Open Font License), with Cyrillic and Kazakh letters -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Noto+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <!-- Shared header (FR-02, FR-11): same on every page, only aria-current changes -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Nurdana Mukatay, home page" data-i18n-attr="aria-label:brand.aria">
+        <span class="brand-mark" aria-hidden="true">NM</span>
+        <span class="brand-name" aria-hidden="true" data-i18n="site.name">Nurdana Mukatay</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span data-menu-label>Menu</span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main" data-i18n-attr="aria-label:nav.aria">
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="about.html" data-i18n="nav.about">About</a></li>
+          <li><a href="journey.html" data-i18n="nav.journey">Journey</a></li>
+          <li><a href="beyond.html" aria-current="page" data-i18n="nav.beyond">Beyond the Classroom</a></li>
+          <li><a href="projects.html" data-i18n="nav.projects">Games &amp; AR/VR</a></li>
+          <li><a href="ahead.html" data-i18n="nav.ahead">Looking Ahead</a></li>
+        </ul>
+      </nav>
+
+      <div class="lang-switch" role="group" aria-label="Language" data-i18n-attr="aria-label:lang.aria">
+        <button type="button" data-set-lang="kk" lang="kk" aria-pressed="false">KK<span class="vh"> Қазақша</span></button>
+        <button type="button" data-set-lang="ru" lang="ru" aria-pressed="false">RU<span class="vh"> Русский</span></button>
+        <button type="button" data-set-lang="en" lang="en" aria-pressed="true">EN<span class="vh"> English</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <header class="page-head">
+      <p class="label" data-i18n="beyond.kicker">Beyond the Classroom</p>
+      <h1 data-i18n="beyond.title">Dance</h1>
+      <p class="lead" data-i18n="beyond.lead">Dance has been part of my life since childhood. It is one of the main threads of my story, not a side hobby.</p>
+    </header>
+
+    <section class="section  reveal" id="dance-story" aria-labelledby="dance-story-title">
+      <span class="section-num label" data-i18n="beyond.time.num">01</span>
+      <h2 id="dance-story-title" data-i18n="beyond.time.title">How it went</h2>
+      <ol class="timeline">
+        <li class="tl-item">
+          <p class="tl-date label" data-i18n="d.child.date">Childhood</p>
+          <div class="tl-body">
+            <h3 data-i18n="d.child.title">The beginning</h3>
+            <p data-i18n="d.child.text">Dance has been with me since I was a child.</p>
+          </div>
+        </li>
+        <li class="tl-item">
+          <p class="tl-date label">2019–2023</p>
+          <div class="tl-body">
+            <h3 data-i18n="d.2019.title">Studio training</h3>
+            <p data-i18n="d.2019.text">My main dance years: regular training at a dance studio. In this time I also started developing my Instagram and filming dance videos.</p>
+          </div>
+        </li>
+        <li class="tl-item">
+          <p class="tl-date label">2021</p>
+          <div class="tl-body">
+            <h3 data-i18n="d.2021.title">A new choreographer</h3>
+            <p data-i18n="d.2021.text">I joined a different choreographer who motivated me and helped me see my potential.</p>
+          </div>
+        </li>
+        <li class="tl-item">
+          <p class="tl-date label" data-i18n="d.2022.date">28 June 2022</p>
+          <div class="tl-body">
+            <h3 data-i18n="d.2022.title">First performance</h3>
+            <p data-i18n="d.2022.text">My first performance: a flashmob video shoot on Arbat.</p>
+          </div>
+        </li>
+        <li class="tl-item">
+          <p class="tl-date label" data-i18n="d.later.date">Later</p>
+          <div class="tl-body">
+            <h3 data-i18n="d.later.title">Video shoots</h3>
+            <p data-i18n="d.later.text">I took part in several dance video shoots that were later published on YouTube.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section  reveal" id="photos" aria-labelledby="photos-title">
+      <span class="section-num label" data-i18n="beyond.photos.num">02</span>
+      <h2 id="photos-title" data-i18n="beyond.photos.title">Photos</h2>
+      <div class="gallery wide">
+        <figure class="media">
+          <!-- TODO photo: assets/img/dance-01.jpg + caption key beyond.photo1.caption -->
+          <div class="media-placeholder"><span class="label" data-i18n="placeholder.photo">Photo will be added</span></div>
+        </figure>
+        <figure class="media">
+          <!-- TODO photo: assets/img/dance-02.jpg + caption key beyond.photo2.caption -->
+          <div class="media-placeholder"><span class="label" data-i18n="placeholder.photo">Photo will be added</span></div>
+        </figure>
+        <figure class="media">
+          <!-- TODO photo: assets/img/dance-03.jpg + caption key beyond.photo3.caption -->
+          <div class="media-placeholder"><span class="label" data-i18n="placeholder.photo">Photo will be added</span></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section  reveal" id="videos" aria-labelledby="videos-title">
+      <span class="section-num label" data-i18n="beyond.videos.num">03</span>
+      <h2 id="videos-title" data-i18n="beyond.videos.title">Videos</h2>
+      <div><p data-i18n="beyond.videos.intro">A video loads only when you press play. It comes from YouTube in privacy-enhanced mode.</p></div>
+      <div class="videos wide">
+        <div class="video">
+          <!-- TODO video 1: add data-video-id="YOUTUBE_ID" to this div, a title key and remove the placeholder -->
+          <div class="media-placeholder media-placeholder--video"><span class="label" data-i18n="placeholder.video">Video will be added</span></div>
+        </div>
+        <div class="video">
+          <!-- TODO video 2: add data-video-id="YOUTUBE_ID" to this div, a title key and remove the placeholder -->
+          <div class="media-placeholder media-placeholder--video"><span class="label" data-i18n="placeholder.video">Video will be added</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><span data-i18n="footer.privacy">This site has no forms, cookies or analytics. Your language choice is saved only in your own browser.</span> <a class="text-link" href="ahead.html#privacy" data-i18n="footer.privacylink">Privacy statement</a></p>
+      <p><span>© 2026</span> <span data-i18n="footer.made">Made by Nurdana Mukatay with an AI coding assistant, as a KBTU Software Engineering assignment.</span></p>
+      <a class="text-link footer-top" href="#main" data-i18n="footer.top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="js/config.js" defer></script>
+  <script src="i18n/en.js" defer></script>
+  <script src="i18n/ru.js" defer></script>
+  <script src="i18n/kk.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
