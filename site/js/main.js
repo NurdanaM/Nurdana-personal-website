@@ -220,7 +220,8 @@
     play.addEventListener("click", function () {
       var frame = document.createElement("iframe");
       frame.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1" + (start ? "&start=" + start : "");
-      frame.title = play.textContent;
+      // Readable, translated title for screen readers (NFR-03), e.g. "Dance video: Copines".
+      frame.title = (titleKey && i18n.t(titleKey)) || i18n.t("video.play") || "Video";
       frame.allow = "autoplay; encrypted-media; picture-in-picture";
       frame.allowFullscreen = true;
       frame.loading = "lazy";
