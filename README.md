@@ -4,7 +4,8 @@ My personal website for **Software Engineering, TSIS #01** (KBTU, Information Sy
 The idea of the site is "A creative mind in a digital world": it shows my two sides,
 creativity (dance) and technology (code, Unity, AR/VR).
 
-- Live site: `https://<my-subdomain>` (will be added after deployment)
+- Live site: https://nurdana-mukatay.freedev.app
+- Repository: https://github.com/NurdanaM/Nurdana-personal-website
 - Languages: Kazakh, Russian, English
 - Type: static website (HTML, CSS, JavaScript), no backend, no login, no cookies, no analytics
 - Hosting: InfinityFree, free subdomain, HTTPS
@@ -52,7 +53,7 @@ docs/              report parts: T1 requirements, T2 content and privacy,
                    T3 design, T6 testing; diagrams/ has the Mermaid sources
 site/
   *.html           six pages + 404
-  .htaccess        UTF-8 and the custom 404 page
+  .htaccess        UTF-8, the custom 404 page and the redirect to HTTPS
   css/style.css    all styles, colours and fonts are variables at the top
   js/i18n.js       language switching (KZ / RU / EN)
   js/main.js       menu, email reveal, red line, reveal on scroll, dialogs, videos

@@ -2,7 +2,7 @@
 
 Nurdana Mukatay, TSIS #01.
 
-**Status:** the local tests were run on 03–04 December 2026. The tests marked "Not run yet" need the deployed site, a real phone or another person, and I will fill them in before the submission.
+**Status:** the local tests were run on 03–04 December 2026. The site went live on 04 December 2026 at https://nurdana-mukatay.freedev.app, and the deployed checks (T-12, T-16, T-17) were run the same evening. The tests still marked "Not run yet" need a real phone or another person.
 
 **Environment for the local tests:** MacBook (macOS), Microsoft Edge (also in headless mode for screenshots and page checks), local server `python3 -m http.server 8000` in `site/`, small Node.js scripts to compare the translation files. Screenshots are kept as evidence for the report.
 
@@ -21,12 +21,12 @@ Nurdana Mukatay, TSIS #01.
 | T-09 | Fallback if a translation file is missing (NFR-10) | Happened for real (D-01): the Kazakh file was renamed and the pages could not load it | Pages show English, no empty places, no raw keys | **Pass**: English was shown everywhere | D-01 |
 | T-10 | Videos load only on request (AC-12) | Open Beyond, check the page before any click, then press play | Before the click there is no YouTube iframe; after the click the video starts at 1:52 / 1:13 | Before click: **Pass** (0 iframes, button shows "From 1:52"). Playing: **Not run yet**, on the deployed site, see D-05 | DOM check |
 | T-11 | Privacy check of the content | Search the HTML and texts for e-mail, phone numbers, grades; read every page | No phone, address, grades or scans; e-mail is not written in the HTML | **Pass** | search output, T2 inventory |
-| T-12 | 404 page in three languages | Open `404.html` in KZ, RU, EN | Friendly text in the chosen language and a link to Home | **Pass** locally. Redirect of a wrong address to 404 works only on the hosting (`.htaccess`): **Not run yet** | page check |
+| T-12 | 404 page in three languages | Open `404.html` in KZ, RU, EN | Friendly text in the chosen language and a link to Home | **Pass**: locally and on the deployed site, a wrong address (`/does-not-exist.html`) shows the 404 page in KZ, RU and EN | page check |
 | T-13 | Keyboard use (AC-18) | Use only Tab, Shift+Tab, Enter and Esc on every page | Every link and button is reachable, focus is visible, dialogs close with Esc | **Not run yet** | |
 | T-14 | Lighthouse (performance, accessibility) | Edge DevTools → Lighthouse, mobile, on the deployed Home and Games pages | Performance ≥ 85, Accessibility ≥ 90 | **Not run yet** | |
 | T-15 | Browsers and phones (NFR-09) | Open the deployed site in Chrome, Safari, Firefox, and on an Android/iPhone | Same layout and working language buttons | **Not run yet** | |
-| T-16 | HTTPS on the public site (AC-20) | Open the public URL with `https://` | Lock icon, no security warning | **Not run yet** | |
-| T-17 | Kazakh letters on the deployed site (NFR-08) | Open the deployed site in KZ, look for ә ғ қ ң ө ұ ү һ і | All letters display in the site fonts | Locally **Pass** (screenshots); deployed **Not run yet** | |
+| T-16 | HTTPS on the public site (AC-20) | Open the public URL with `https://` | Lock icon, no security warning | **Pass**: valid certificate (ZeroSSL, until 02 Feb 2027); `http://` is redirected to `https://` by `.htaccess` (fixed in D-07) | certificate check, browser check |
+| T-17 | Kazakh letters on the deployed site (NFR-08) | Open the deployed site in KZ, look for ә ғ қ ң ө ұ ү һ і | All letters display in the site fonts | **Pass**: locally and on the deployed site | `docs/screenshots/live_journey_kz.jpg` |
 | T-18 | User test with another person | A friend uses the site on a phone without help: switch language, find the projects, reveal the e-mail, open a video | They manage every task; I write down what was unclear | **Not run yet** | |
 | T-19 | No secrets in the repository (NFR-05) | Search the repository for passwords, keys and tokens | Nothing found | **Pass**: only the words "design tokens" in CSS comments | search output |
 
@@ -53,8 +53,8 @@ Nurdana Mukatay, TSIS #01.
 | AC-17 | NFR-01 | T-04 | Pass |
 | AC-18 | NFR-03 | T-13 | Not run yet |
 | AC-19 | FR-12, NFR-03 | T-07, T-03 | Pass |
-| AC-20 | NFR-05 | T-16 | Not run yet |
-| AC-21 | all | T-05, T-06, T-08 locally; deployed check in T-15/T-17 | Local Pass; deployed not run yet |
+| AC-20 | NFR-05 | T-16 | Pass |
+| AC-21 | all | T-05, T-06, T-08 locally; T-01, T-12, T-17 on the deployed site; T-15 phones | Pass locally and deployed; phones not run yet |
 
 ## 3. Defects found and fixed
 
@@ -66,6 +66,7 @@ Nurdana Mukatay, TSIS #01.
 | D-04 | A photo was in HEIC format, which browsers cannot show; two photos were over 400 KB. | File check before adding photos | Converted to JPG and compressed, all files now under 400 KB | Fixed |
 | D-05 | The YouTube player shows "Error 153" when the page is opened as a local file (`file://`), because YouTube needs a real web address. | Testing the video player locally | Not a site bug; the README says the player needs http/https. Must be checked on the deployed site (T-10). | Known limitation |
 | D-06 | When I changed the Home portrait to a new iPhone photo, I found GPS coordinates in the photo file (also in `dance-01.jpg`). Anyone could download the photo and see where it was taken. | Checking the new photo before publishing | Removed all metadata (Exif) from both files and checked every image again: no location data left | Fixed |
+| D-07 | After the upload, the site also opened over plain `http://` without the lock icon. | Checking the deployed site | Added an HTTPS redirect to `.htaccess` and uploaded it again; `http://` now goes to `https://` | Fixed |
 
 ## 4. Security and dependability review
 
