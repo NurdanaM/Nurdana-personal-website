@@ -16,7 +16,7 @@ Nurdana Mukatay, TSIS #01.
 | T-04 | Responsive layout | Screenshots at 320, 360, 375, 768, 1366 and 1920 px wide, pages in KZ/RU/EN | No horizontal scrolling, on phones the menu is a button, photos fit the screen | **Pass** after fixing D-02 | screenshots |
 | T-05 | Internal links and assets | Script checks that every local `href` and `src` file exists | No missing files | **Pass**: 0 missing | script output |
 | T-06 | External links | Open GitHub, Instagram, Sketchfab and both YouTube links; check `target` and `rel` | All open (HTTP 200), all have `target="_blank" rel="noopener noreferrer"` and a hidden "opens in a new tab" text | **Pass** | curl output, code check |
-| T-07 | Images | Check every `<img>` for a translated `alt`, `width`, `height`, and the file size | 11 of 11 images have translated alt text, size is set, every file is under 400 KB (largest 262 KB) | **Pass** | code check, file list |
+| T-07 | Images | Check every `<img>` for a translated `alt`, `width`, `height`, and the file size | 11 of 11 images have translated alt text, size is set, every file is under 400 KB (largest 341 KB, the portrait), no location data in the files | **Pass** | code check, file list |
 | T-08 | No console errors | Open every page in three languages and read the browser console | No errors from the site and no "[i18n] missing" warnings | **Pass** | console log |
 | T-09 | Fallback if a translation file is missing (NFR-10) | Happened for real (D-01): the Kazakh file was renamed and the pages could not load it | Pages show English, no empty places, no raw keys | **Pass**: English was shown everywhere | D-01 |
 | T-10 | Videos load only on request (AC-12) | Open Beyond, check the page before any click, then press play | Before the click there is no YouTube iframe; after the click the video starts at 1:52 / 1:13 | Before click: **Pass** (0 iframes, button shows "From 1:52"). Playing: **Not run yet**, on the deployed site, see D-05 | DOM check |
@@ -65,6 +65,7 @@ Nurdana Mukatay, TSIS #01.
 | D-03 | In Kazakh, the menu said "Алдағы жоспарлар" but the page title and heading said "Алға қарай". | Comparing menu labels with page titles | Same name everywhere | Fixed |
 | D-04 | A photo was in HEIC format, which browsers cannot show; two photos were over 400 KB. | File check before adding photos | Converted to JPG and compressed, all files now under 400 KB | Fixed |
 | D-05 | The YouTube player shows "Error 153" when the page is opened as a local file (`file://`), because YouTube needs a real web address. | Testing the video player locally | Not a site bug; the README says the player needs http/https. Must be checked on the deployed site (T-10). | Known limitation |
+| D-06 | When I changed the Home portrait to a new iPhone photo, I found GPS coordinates in the photo file (also in `dance-01.jpg`). Anyone could download the photo and see where it was taken. | Checking the new photo before publishing | Removed all metadata (Exif) from both files and checked every image again: no location data left | Fixed |
 
 ## 4. Security and dependability review
 
