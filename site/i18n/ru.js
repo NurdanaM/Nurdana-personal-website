@@ -17,7 +17,7 @@ window.I18N.ru = {
   "lang.aria": "Язык",
   "ext.newtab": "(откроется в новой вкладке)",
   "footer.privacy": "На сайте нет форм, cookie и аналитики. Выбранный язык сохраняется только в вашем браузере.",
-  "footer.made": "Сайт сделала Нурдана Мукатай с помощью Claude Code в рамках задания по Software Engineering в КБТУ.",
+  "footer.made": "Личный сайт, сделан как проект по Software Engineering в КБТУ.",
   "footer.top": "Наверх",
 
   /* ---- Главная (FR-01, FR-12) ---- */

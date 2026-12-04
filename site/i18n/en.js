@@ -18,7 +18,7 @@ window.I18N.en = {
   "lang.aria": "Language",
   "ext.newtab": "(opens in a new tab)",
   "footer.privacy": "This site has no forms, cookies or analytics. Your language choice is saved only in your own browser.",
-  "footer.made": "Made by Nurdana Mukatay with Claude Code, as a KBTU Software Engineering assignment.",
+  "footer.made": "Personal website, made as a KBTU Software Engineering project.",
   "footer.top": "Back to top",
 
   /* ---- Home (FR-01, FR-12) ---- */

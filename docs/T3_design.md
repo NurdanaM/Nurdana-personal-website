@@ -43,7 +43,7 @@ I kept the layout the same on all pages: a header with my name, the menu and the
 | |------------------------------------------------------------|
 | |  01   Two sides:  Creativity  |  Technology                |
 +--------------------------------------------------------------+
-| footer: privacy note, made with Claude Code      Back to top |
+| footer: privacy note, © 2026, project note       Back to top |
 +--------------------------------------------------------------+
   "|" on the left = the thin red signature line
 ```
