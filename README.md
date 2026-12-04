@@ -71,7 +71,7 @@ links as `?lang=`, so it stays when you go to another page.
 
 ## How I worked
 
-I built the site with **Claude Code** (Anthropic) as my vibe-coding tool. I wrote the
+I built the site with **Claude** as my vibe-coding tool. I wrote the
 requirements first (docs/T1_requirements.md), then gave the AI my requirements,
 facts about me and the design rules as context, and built the site page by page.
 After that I added my own photos and project descriptions, changed the design,

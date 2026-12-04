@@ -89,7 +89,7 @@ assets/img/        photos and screenshots (≤ 400 KB each), exported from ../Ph
 - Done: all pages, language engine, contact, privacy statement, 404, portrait,
   3 dance photos, 3 Unity projects (Interactive AR, AR Foundation, VR) with screenshots.
 - Facts confirmed by the owner: finished school and entered KBTU in 2024; the site
-  was built with Claude Code.
+  was built with Claude.
 - Two dance videos on beyond.html start where Nurdana appears (1:52 and 1:13).
 - `dance-02.jpg` is the Arbat flashmob (28 June 2022); the owner confirmed that all
   participants gave permission for publication before the shoot.
