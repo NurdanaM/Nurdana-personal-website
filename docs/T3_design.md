@@ -30,7 +30,7 @@ I kept the layout the same on all pages: a header with my name, the menu and the
 
 ```
 +--------------------------------------------------------------+
-| | Nurdana Mukatay                              KZ | RU | EN   |
+| | Nurdana Mukatay                              KZ | RU | EN  |
 | Home  About  Journey  Beyond  Games & AR/VR  Looking Ahead   |
 +--------------------------------------------------------------+
 | |  INFORMATION SYSTEMS · KBTU                                |
