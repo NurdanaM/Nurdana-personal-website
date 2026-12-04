@@ -41,7 +41,7 @@ Version 2 (the same evening) added the other pages: Journey, Beyond the Classroo
 | Placeholders for photos and projects | Added my own photos, three Unity projects with my descriptions, two dance videos that start where I appear | `66baf9f` |
 | Kazakh text sounded like machine translation | Corrected the Kazakh texts myself, in two rounds | `8a84be9`, `02803fa` |
 | New portrait photo from my phone | Converted HEIC to JPG and found GPS coordinates in the file, removed them | `78dc348` |
-| Footer said "Made by … with Claude Code" | Replaced it with a neutral project note | `e34844c` |
+| Footer had my name and the name of the AI tool | Replaced it with a neutral project note | `e34844c` |
 | One project screenshot was not good | Removed it, kept one | `3848a31` |
 | Site opened over plain http too | HTTPS redirect in `.htaccess` | `6a5550d` |
 | Lighthouse and code review findings | Lighter portrait, favicon, translated video title (see T7) | `cc345a0` |
