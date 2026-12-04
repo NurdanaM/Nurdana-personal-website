@@ -8,8 +8,8 @@ Software Engineering, TSIS #01: vibe-coded personal website
 | Programme | Information Systems, School of Information Technology and Engineering, KBTU (year 3) |
 | Course | Software Engineering, Teacher-Supervised Individual Study #01 (TSIS #01) |
 | Project | Personal website "A creative mind in a digital world" (Kazakh / Russian / English) |
-| Version / date | v1.2, 04 December 2026 (see the change log in section 8) |
-| AI-use note | First draft prepared with Claude on 02 December 2026; reviewed and finalised by me. v1.2 updated with Claude after the build. |
+| Version / date | v1.3, 04 December 2026 (see the change log in section 7) |
+| AI-use note | First draft prepared with Claude on 02 December 2026; reviewed and finalised by me. v1.2 and v1.3 updated with Claude after the build. |
 
 ## 1. Project overview
 
@@ -124,7 +124,7 @@ Priority uses MoSCoW (Must, Should, Could, Won't).
 
 | ID | Backlog item | Linked to | Priority | Iteration |
 |---|---|---|---|---|
-| B-01 | Requirements baseline approved at Checkpoint #01 | All FR/NFR | Must | 1 |
+| B-01 | Requirements baseline (this document) | All FR/NFR | Must | 1 |
 | B-02 | Content inventory and privacy classification (T2) | FR-04 to FR-10, NFR-04 | Must | 1 |
 | B-03 | Sitemap, wireframes and UML diagrams (T3) | FR-11 | Must | 1 |
 | B-04 | First AI prompt and first usable version (Home, navigation) | FR-01, FR-11 | Must | 1 |
@@ -141,19 +141,7 @@ Priority uses MoSCoW (Must, Should, Could, Won't).
 | B-15 | Dark mode or an additional language | - | Could | Not planned |
 | B-16 | Login area, CMS, blog | - | Won't | Out of scope |
 
-## 6. Supervision checkpoint log
-
-After each teacher supervision checkpoint, the feedback and the resulting changes to this baseline are recorded here.
-
-| Checkpoint | Date | Teacher feedback | Changes made to requirements or backlog |
-|---|---|---|---|
-| #01 Requirements approval | (date) | (fill in after the meeting) | (fill in) |
-| #02 Design approval | (date) | (fill in after the meeting) | (fill in) |
-| #03 Prototype review | (date) | (fill in after the meeting) | (fill in) |
-| #04 Quality review | (date) | (fill in after the meeting) | (fill in) |
-| #05 Launch review | (date) | (fill in after the meeting) | (fill in) |
-
-## 7. Preliminary traceability map
+## 6. Preliminary traceability map
 
 This map links requirements to stories and acceptance criteria. In Task 6 each criterion gets a test and a result (docs/T6_testing.md).
 
@@ -181,10 +169,11 @@ This map links requirements to stories and acceptance criteria. In Task 6 each c
 | NFR-08 | US-01 | AC-03 |
 | NFR-07, NFR-09, NFR-10 | - | No user-facing criterion; verified by repository review, cross-browser and failure tests in T6 |
 
-## 8. Change log
+## 7. Change log
 
 | Version | Date | What changed and why |
 |---|---|---|
 | v1.0 | 02 Dec 2026 | First baseline. |
 | v1.1 | 03 Dec 2026 | The projects page was narrowed to game and immersive (Unity AR/VR) work. FilmSpace and the room checker are only mentioned under their subjects. |
 | v1.2 | 04 Dec 2026 | 1) The vibe-coding tool is Claude, not Bolt.new, so 1.1, 1.5, R-01, B-04 and the iteration plan were updated. 2) FR-07 and AC-13: I could not find the exact authors of the free 3D models, so they are credited with their source, a link to Sketchfab. 3) Design changed after I saw the first version: stricter fonts (IBM Plex Sans and Mono instead of Noto Serif and Inter), a light grey background, my name instead of the "NM" box, and "KZ" instead of "KK" on the language button. This does not change any requirement, but it is recorded here. |
+| v1.3 | 04 Dec 2026 | The supervision checkpoint log was removed: the teacher said that checkpoint meetings and feedback records are not needed for this work. No requirement changed. |

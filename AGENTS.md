@@ -2,7 +2,7 @@
 
 Personal website of **Nurdana Mukatay** (KBTU, Information Systems, year 3) for
 Software Engineering TSIS #01. Concept: "A creative mind in a digital world".
-Requirements baseline: `docs/T1_requirements.md` v1.2 (FR-01…FR-14, NFR-01…NFR-10, AC-01…AC-21).
+Requirements baseline: `docs/T1_requirements.md` v1.3 (FR-01…FR-14, NFR-01…NFR-10, AC-01…AC-21).
 Deadline: 06 December 2026, 23:59.
 
 ## Scope
@@ -25,7 +25,7 @@ Deadline: 06 December 2026, 23:59.
 ## File map
 ```
 AGENTS.md README.md LICENSE   repository root
-docs/              report parts (T1, T2, T3, T6) and diagram sources (docs/diagrams/*.mmd)
+docs/              report parts (T1 to T8), diagram sources (docs/diagrams/*.mmd), first prompt (docs/ai/), screenshots
 site/              the website itself — everything below is inside site/
 index.html about.html journey.html beyond.html projects.html ahead.html 404.html
 .htaccess          UTF-8 charset, custom 404
@@ -35,6 +35,7 @@ js/i18n.js         language engine
 js/main.js         menu, email reveal, signature line, reveal on scroll, info dialogs, click-to-load video
 i18n/en.js ru.js kz.js   all visible text, one flat object per language
 assets/img/        photos and screenshots (≤ 400 KB each), exported from ../Photosforsite/
+assets/favicon.svg tab icon
 ```
 
 ## Conventions
@@ -85,15 +86,13 @@ assets/img/        photos and screenshots (≤ 400 KB each), exported from ../Ph
 - AC-21: no broken links or missing assets; no console errors.
 - No raw keys or empty text in any language; all three `i18n` files have the same keys.
 
-## Status (03 Dec 2026)
-- Done: all pages, language engine, contact, privacy statement, 404, portrait,
-  3 dance photos, 3 Unity projects (Interactive AR, AR Foundation, VR) with screenshots.
-- Facts confirmed by the owner: finished school and entered KBTU in 2024; the site
-  was built with Claude.
-- Two dance videos on beyond.html start where Nurdana appears (1:52 and 1:13).
-- `dance-02.jpg` is the Arbat flashmob (28 June 2022); the owner confirmed that all
-  participants gave permission for publication before the shoot.
-- 3D model credits: the owner cannot trace the exact authors; models are publicly
-  available on Sketchfab, credited with a link to sketchfab.com (owner's decision).
-- Original photos live in `../Photosforsite/` (not uploaded to hosting).
-- Still to write: README.md (with font licences), LICENSE, tests and traceability (T6).
+## Status (04 Dec 2026)
+- Released: https://nurdana-mukatay.freedev.app (InfinityFree, HTTPS, `.htaccess` redirects http to https). Tag `v1.0`.
+- Done: all pages in KZ/RU/EN (all Kazakh texts corrected by the owner), photos, 3 Unity projects,
+  2 videos (start at 1:52 and 1:13), favicon, report parts T1 to T8 in `docs/`.
+- Facts confirmed by the owner: finished school and entered KBTU in 2024; the site was built with Claude.
+- `dance-02.jpg` is the Arbat flashmob (28 June 2022); all participants gave permission before the shoot.
+- 3D model credits: exact authors unknown; credited with a link to sketchfab.com (owner's decision).
+- Photos must have no metadata (GPS) before publishing; originals live in `../Photosforsite/`.
+- The footer has no name of the owner and no name of the AI tool (owner's decision).
+- Commits: author Nurdana Mukatay with the GitHub noreply address; no co-author lines.

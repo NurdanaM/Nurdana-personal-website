@@ -50,7 +50,10 @@ AGENTS.md          instructions for AI coding assistants (scope, rules, checks)
 README.md          this file
 LICENSE            licence for the code; my photos and texts are not included
 docs/              report parts: T1 requirements, T2 content and privacy,
-                   T3 design, T6 testing; diagrams/ has the Mermaid sources
+                   T3 design, T4/T5 implementation and languages, T6 testing,
+                   T7 AI workflow and review, T8 launch and reflection;
+                   diagrams/ has the Mermaid sources, ai/ the first prompt,
+                   screenshots/ the evidence
 site/
   *.html           six pages + 404
   .htaccess        UTF-8, the custom 404 page and the redirect to HTTPS
@@ -59,7 +62,8 @@ site/
   js/main.js       menu, email reveal, red line, reveal on scroll, dialogs, videos
   js/config.js     email parts, GitHub and Instagram links
   i18n/en.js ru.js kz.js   all texts, one file per language
-  assets/img/      my photos and screenshots, each under 400 KB
+  assets/img/      my photos and screenshots, each under 400 KB, no GPS data
+  assets/favicon.svg  the tab icon
 ```
 
 ## How the languages work
