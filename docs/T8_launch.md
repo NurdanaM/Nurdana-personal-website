@@ -22,7 +22,8 @@ All checks were made on the deployed site, not only locally (details in T6):
 - Kazakh letters display correctly (T-17).
 - Videos start only after a click and at the right minute (T-10, checked by me in the browser).
 - Mobile layout on a real phone, done by a friend in the user test (T-15, T-18).
-- Lighthouse on the deployed Home and Games pages (T-14).
+- Lighthouse on the deployed Home and Games pages: Performance 82, Accessibility 100, Best practices 100, SEO 100 (T-14).
+- A last check of the phone layout found that the menu button was not translated on the first load; fixed before the release (D-11).
 
 ## 3. Screenshots
 
@@ -30,11 +31,11 @@ All checks were made on the deployed site, not only locally (details in T6):
 
 ![Deployed Journey page in Kazakh](screenshots/live_journey_kz.jpg)
 
-![Deployed Home page on a 390 px phone screen, Russian](screenshots/live_home_mobile_ru.jpg)
+![Home page on a 390 px phone screen, Russian, after fix D-11](screenshots/home_mobile_ru.jpg)
 
 ## 4. Hosting limitations
 
-- **Slow first answer from the server.** On the free plan the server sometimes needs 2–4 seconds to answer, and the first visit goes through InfinityFree's bot check (a short redirect that adds `?i=1` to the address). Because of this, Lighthouse performance on the deployed site is lower than locally. It cannot be changed on free hosting.
+- **Slow first answer from the server.** On the free plan the server sometimes needs 2–4 seconds to answer, and the first visit goes through InfinityFree's bot check (a short redirect that adds `?i=1` to the address). Because of this, Lighthouse performance on the deployed site is 82, while locally it is 98. It cannot be changed on free hosting.
 - **No access for simple bots.** The same bot check means tools like `curl` get a check page instead of my site. Normal browsers are not affected.
 - **New domain.** InfinityFree says a new domain can take up to 72 hours to work everywhere. Mine worked the same evening.
 - **Limits of the free plan:** daily traffic limits and no e-mail on the domain. A personal site does not need more.

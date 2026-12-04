@@ -57,7 +57,7 @@ I tried not to write short, vague prompts. Instead I gave the AI:
 
 ### 4.4 Finding I could not fix (hosting limitation)
 
-Lighthouse on the deployed site showed a slow server answer (about 3.7 s) and an extra redirect. The agent suggested faster hosting or a CDN. This is not possible here: the assignment requires InfinityFree with a free subdomain and nothing paid. The redirect is InfinityFree's own bot check (it adds `?i=1` to the address) and cannot be turned off on the free plan. I recorded it as a known limitation in T8 and `04_Demo.txt`.
+Lighthouse on the deployed site showed a slow server answer (about 3.7 s) and an extra redirect. The agent suggested faster hosting or a CDN. This is not possible here: the assignment requires InfinityFree with a free subdomain and nothing paid. The redirect is InfinityFree's own bot check (it adds `?i=1` to the address) and cannot be turned off on the free plan. After the accepted fixes, the deployed score went from 67 and 72 to 82 (Home and Games); locally it is 98. I recorded the rest as a known limitation in T8 and `04_Demo.txt`.
 
 ### 4.5 Checked and fine
 

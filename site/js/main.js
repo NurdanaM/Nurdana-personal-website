@@ -35,6 +35,8 @@
     document.addEventListener("site:languagechange", function () {
       setMenu(toggle.getAttribute("aria-expanded") === "true");
     });
+    // i18n.js has already run before this file, so set the translated label now (FR-12).
+    setMenu(false);
   }
 
   /* ---------- 2. Email reveal (FR-09, NFR-05) ----------
