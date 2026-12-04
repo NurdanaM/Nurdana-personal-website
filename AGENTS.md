@@ -63,7 +63,7 @@ assets/img/        photos and screenshots (≤ 400 KB each), exported from ../Ph
 - Fonts: IBM Plex Sans (headings and body), IBM Plex Mono (labels, numbers, dates),
   both SIL OFL, via Google Fonts. No serif fonts.
 - Brand in the header: the name only, with a 2 px accent rule on its left (no "NM" box).
-- Language buttons read KZ / RU / EN; the language code stays `kk` (`lang="kk"`, `?lang=kk`, `window.I18N.kk`); the Kazakh file is `i18n/kz.js`, texts up to the About page were corrected by the owner.
+- Language buttons read KZ / RU / EN; the language code stays `kk` (`lang="kk"`, `?lang=kk`, `window.I18N.kk`); the Kazakh file is `i18n/kz.js`; all Kazakh texts were reviewed and corrected by the owner (04 Dec 2026).
 - Left-aligned editorial layout, numbered sections with a hairline, text column ~680 px.
 - One signature element: the dark-red line at the left edge (static under reduced motion).
 - Do NOT add: gradients, glassmorphism, coloured shadows, dark mode, emoji,

@@ -13,13 +13,13 @@ The facts in the texts come only from me. The AI helped with wording and transla
 |---|---|---|---|---|---|
 | Home | name, short intro, two sides, links | me | ✓ (checked by me) | ✓ | ✓ |
 | About | who I am, languages and school, creativity and technology, interests, values | me | ✓ (checked by me) | ✓ | ✓ |
-| Journey | school, olympiads, Altyn Belgi, KBTU (2024–now), five subjects | me | ✓ | ✓ | ✓ |
-| Beyond the Classroom | dance story 2019–2023, photos, videos | me | ✓ | ✓ | ✓ |
-| Games & AR/VR | three Unity projects: purpose, what I did, role, tools, credits | me | ✓ | ✓ | ✓ |
-| Looking Ahead | open directions, contact, privacy statement | me | ✓ | ✓ | ✓ |
-| 404, menu, footer, buttons, alt texts, page titles and descriptions | interface texts | me + AI wording | ✓ | ✓ | ✓ |
+| Journey | school, olympiads, Altyn Belgi, KBTU (2024–now), five subjects | me | ✓ (checked by me) | ✓ | ✓ |
+| Beyond the Classroom | dance story 2019–2023, photos, videos | me | ✓ (checked by me) | ✓ | ✓ |
+| Games & AR/VR | three Unity projects: purpose, what I did, role, tools, credits | me | ✓ (checked by me) | ✓ | ✓ |
+| Looking Ahead | open directions, contact, privacy statement | me | ✓ (checked by me) | ✓ | ✓ |
+| 404, menu, footer, buttons, alt texts, page titles and descriptions | interface texts | me + AI wording | ✓ (checked by me) | ✓ | ✓ |
 
-I corrected the Kazakh texts for the menu, footer, Home and About myself. The other Kazakh texts are marked `// REVIEW` in `kz.js` and I check them before the release.
+I corrected the Kazakh texts myself in two rounds: first the menu, footer, Home and About, then all the other pages (Journey, Beyond, Games & AR/VR, Looking Ahead, 404, photo descriptions).
 
 ### 1.2 Photos, videos and other external items
 
