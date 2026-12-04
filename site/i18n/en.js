@@ -215,8 +215,6 @@ window.I18N.en = {
   "p1.did.5": "An interactive samovar that you can rotate, move and scale.",
   "p1.role": "Everything in the project: scene, models, scripts and interactions.",
   "p1.credits": "Free, publicly available 3D models from",
-  "p1.shot1.alt": "Unity editor with the AR scene of a yurt, a horse and a samovar on a grass base, shown over the camera image, with sliders for move, rotate and scale",
-  "p1.shot1.caption": "The AR scene running over the camera image",
   "p1.shot2.alt": "Unity scene view with a horse, a yurt, a dombra, a samovar, a carpet and a red “Discover Kazakh Culture” button",
   "p1.shot2.caption": "The scene in the Unity editor",
   "p2.title": "AR Foundation: Marshall in my room",

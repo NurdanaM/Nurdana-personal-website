@@ -29,7 +29,7 @@ I corrected the Kazakh texts myself in two rounds: first the menu, footer, Home 
 | `dance-01.jpg` | Beyond | me training at the studio (two frames) | my own photo | mine |
 | `dance-02.jpg` | Beyond | flashmob on Arbat, 28 June 2022, other dancers and the audience | from the flashmob shoot | everyone in the shoot agreed to publication before filming; no names are given |
 | `dance-03.jpg` | Beyond | me in an empty dance hall | my own photo | mine |
-| `ar-interactive-1.jpg`, `ar-interactive-2.jpg` | Games & AR/VR | my Unity AR scene "Discover Kazakh Culture" | my own screenshots | mine |
+| `ar-interactive-2.jpg` | Games & AR/VR | my Unity AR scene "Discover Kazakh Culture" | my own screenshots | mine |
 | `ar-foundation-1/2/3.jpg` | Games & AR/VR | my AR Foundation app with the Marshall model | my own screenshots | mine |
 | `vr-1.jpg`, `vr-2.jpg` | Games & AR/VR | my VR gallery scene | my own screenshots | mine |
 | 3D models in the projects (yurt, horse, dombra, carpet, samovar, Marshall, gallery, gun, bottles) | inside my screenshots | free, publicly available models from Sketchfab | linked to sketchfab.com; exact authors could not be traced |
